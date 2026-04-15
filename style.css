@@ -1,0 +1,195 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #BFB6AE;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+.tarjeta {
+    background-color: white;
+    width: 100%;
+    max-width: 900px;
+    border-radius: 24px;
+    padding: 45px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+    border: 1px solid #A68A56;
+}
+
+.perfil-header {
+    display: block;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.info-principal {
+    display: block;
+}
+
+.nombre-resaltado {
+    font-size: 36px;
+    font-weight: bold;
+    color: #012840;
+    margin-bottom: 20px;
+    display: inline-block;
+    border-bottom: 5px solid #000000;
+    padding-bottom: 5px;
+}
+
+.ficha-tecnica {
+    width: 320px;
+    float: right;
+    margin-left: 25px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.ficha-tecnica img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 2px solid #025373;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.etiqueta-info {
+    font-size: 12px;
+    font-weight: 800;
+    color: #03588C;
+    letter-spacing: 2px;
+    margin: 20px 0 8px 0;
+    text-transform: uppercase;
+}
+
+.info-detallada {
+    text-align: left;
+    font-size: 14px;
+    background-color: #F8F9FA;
+    border: 1px solid #A68A56;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.info-detallada p {
+    margin: 10px 0;
+    border-bottom: 1px solid #E2E8F0;
+    padding-bottom: 6px;
+    color: #012840;
+}
+
+.info-detallada p:last-child {
+    border-bottom: none;
+}
+
+.info-detallada strong {
+    color: #025373;
+}
+
+.subtitulo,
+.subtitulo-inf,
+.subtitulo-ado {
+    font-size: 22px;
+    font-weight: bold;
+    color: #012840;
+    margin: 25px 0 15px 0;
+    display: block;
+    border-left: 6px solid #A68A56;
+    padding-left: 15px;
+    clear: none;
+}
+
+.texto-contenido {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #012840;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.lista-metas {
+    margin-top: 15px;
+    padding-left: 25px;
+    color: #012840;
+    font-size: 16px;
+}
+
+.lista-metas li {
+    margin-bottom: 8px;
+}
+
+.seccion-social {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+    padding-top: 15px;
+    border-top: 1px solid #f1f1f1;
+}
+
+.titulo-social {
+    font-size: 18px;
+    font-weight: bold;
+    color: #012840;
+}
+
+.grupo-iconos {
+    display: flex;
+    gap: 20px;
+}
+
+.icono-red {
+    color: #8E8E8E;
+    font-size: 22px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.icono-red:hover {
+    transform: scale(1.2);
+}
+
+.fa-tiktok:hover {
+    color: #000000;
+}
+
+.fa-youtube:hover {
+    color: #FF0000;
+}
+
+.fa-twitch:hover {
+    color: #9146FF;
+}
+
+.fa-discord:hover {
+    color: #5865F2;
+}
+
+.fa-steam:hover {
+    color: #171a21;
+}
+
+.fa-bolt:hover {
+    color: #53FC18;
+}
+
+@media (max-width: 850px) {
+    .ficha-tecnica {
+        float: none;
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto 30px auto;
+    }
+
+    .tarjeta {
+        padding: 30px 20px;
+    }
+
+    .seccion-social {
+        justify-content: center;
+    }
+}
